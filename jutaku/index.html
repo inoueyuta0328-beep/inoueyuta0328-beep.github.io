@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自動切り抜き 投稿代行</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif;
+         line-height: 1.8; max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
+  h1 { font-size: 1.5rem; } h2 { font-size: 1.1rem; margin-top: 2rem; }
+  ul { padding-left: 1.2rem; } nav a { margin-right: 1rem; }
+  footer { margin-top: 3rem; font-size: .9rem; opacity: .7; }
+</style>
+</head>
+<body>
+<nav><a href="./">サービスについて</a><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用規約</a></nav>
+
+<h1>自動切り抜き 投稿代行</h1>
+<p>配信者・動画投稿者（以下「お客様」）の依頼を受けて、お客様の配信から切り抜き動画を作り、
+<strong>お客様ご本人が承認したものだけ</strong>を、お客様が所有するYouTubeチャンネルへ予約投稿するサービスです。</p>
+
+<h2>しくみ</h2>
+<ul>
+  <li>お客様とのやりとりは、専用の Discord サーバー内の、お客様専用チャンネルで行います</li>
+  <li>最初に聞き込みフォーム（活動名・SNSのリンク・切り抜きの希望・NG など）に答えていただきます</li>
+  <li>公開されている配信・動画をもとに切り抜きを作り、Discord で確認をお願いします</li>
+  <li>お客様が「OK」を押したものだけを投稿します。押されなかったものは投稿しません</li>
+</ul>
+
+<h2>お願いする Google の権限</h2>
+<ul>
+  <li><code>youtube.upload</code> — お客様が承認した動画を、お客様のチャンネルへアップロード（予約投稿）する</li>
+  <li><code>youtube.readonly</code> — 投稿先が、お客様が許可したチャンネルで間違いないかを確かめる</li>
+</ul>
+<p>この権限では、動画の削除、公開済み動画の書き換え、チャンネル設定の変更、コメントや収益の操作はできません。
+許可はお客様の Google アカウントの「サードパーティ接続」からいつでも取り消せます。</p>
+<footer>お問い合わせ：inoueyuta0328@gmail.com<br>制定日：2026年12月20日</footer>
+</body>
+</html>
