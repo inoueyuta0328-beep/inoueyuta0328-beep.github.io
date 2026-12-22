@@ -1,45 +1,88 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>放置deキリヌキ — 自動切り抜き 投稿代行</title>
+<title>放置deキリヌキ | 配信者向け 自動切り抜きサービス</title>
+<meta name="description" content="配信者の配信アーカイブから縦型ショートの切り抜きを自動で作り、本人がOKしたものだけを本人のYouTubeチャンネルに投稿するサービス。">
 <style>
-  :root { color-scheme: light dark; }
-  body { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif;
-         line-height: 1.8; max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
-  h1 { font-size: 1.5rem; } h2 { font-size: 1.1rem; margin-top: 2rem; }
-  ul { padding-left: 1.2rem; } nav a { margin-right: 1rem; }
-  .join { display: inline-block; margin: 1rem 0; padding: .8rem 1.6rem; border-radius: .6rem; background: #5865F2; color: #fff; font-weight: 700; text-decoration: none; }
-  .note { font-size: .9rem; opacity: .8; }
-  footer { margin-top: 3rem; font-size: .9rem; opacity: .7; }
+body{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.8;margin:0;color:#222;background:#fafafa}
+main{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.7rem;margin:.6em 0 .2em}h2{font-size:1.25rem;border-left:5px solid #e0457b;padding-left:.5em;margin-top:2em}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:.5em;text-align:left}th{background:#f0f0f0}
+.box{background:#fff;border:1px solid #ddd;border-radius:8px;padding:12px 16px}
+.ok{background:#fff4f8;border-color:#e0457b}
+footer{margin-top:3em;padding-top:1em;border-top:1px solid #ccc;font-size:.9rem}
+.join{display:inline-block;background:#e0457b;color:#fff;font-weight:bold;padding:.7em 1.6em;border-radius:8px;text-decoration:none}
+a{color:#0b57d0;word-break:break-all}
 </style>
 </head>
 <body>
-<nav><a href="./">サービスについて</a><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用規約</a><a href="tokushoho.html">特定商取引法に基づく表記</a></nav>
-
-<h1>放置deキリヌキ（自動切り抜き 投稿代行）</h1>
-<p>配信者・動画投稿者（以下「お客様」）の依頼を受けて、お客様の配信から切り抜き動画を作り、
-<strong>お客様ご本人が承認したものだけ</strong>を、お客様が所有するYouTubeチャンネルへ予約投稿するサービスです。</p>
+<main>
+<p><a href="./">ホーム</a>　|　<a href="privacy.html">プライバシーポリシー</a>　|　<a href="terms.html">利用規約</a>　|　<a href="tokushoho.html">特定商取引法に基づく表記</a></p>
+<h1>放置deキリヌキ</h1>
+<p>配信者のための、自動切り抜きサービスです。配信アーカイブから見どころを選び、字幕と演出を付けた縦型ショート（60秒以内）を作ります。<strong>投稿は、毎回あなた本人が「OK」を押した動画だけ</strong>です。</p>
 
 <p><a class="join" href="https://discord.gg/NXYNYEPm3w">はじめる（Discord に参加）</a></p>
-<p class="note">参加すると #受付 だけが見えます。「はじめる」を押すと、あなた専用の非公開チャンネルができ、質問に答える → AI があなたの「配信者カード」を作る → 内容を確かめてからプランを選んでお支払い、の順に進みます。ほかのお客様からあなたのチャンネルは見えません。料金は<a href="tokushoho.html">特定商取引法に基づく表記</a>をご覧ください。</p>
+<p>参加すると、はじめは「#受付」などの案内だけが見えます。「お試し」か「本番で申し込む」を押すと、あなた専用の非公開チャンネルができます。ほかのお客さんからは見えません。</p>
 
-<h2>しくみ</h2>
+<h2>何をするサービスか</h2>
 <ul>
-  <li>お客様とのやりとりは、専用の Discord サーバー内の、お客様専用チャンネルで行います</li>
-  <li>最初に聞き込みフォーム（活動名・SNSのリンク・切り抜きの希望・NG など）に答えていただきます</li>
-  <li>公開されている配信・動画をもとに切り抜きを作り、Discord で確認をお願いします</li>
-  <li>お客様が「OK」を押したものだけを投稿します。押されなかったものは投稿しません</li>
+<li>あなたの YouTube / Twitch の公開アーカイブから、切り抜く場面を選びます。</li>
+<li>話す人ごとに色分けした字幕・つかみのテロップ・効果音・BGM などを付けて、縦型ショートを作ります。</li>
+<li>できた動画は、あなた専用の Discord チャンネルに届きます。内容を見て、OK・却下・直しの依頼を選べます。</li>
+<li>OK した動画だけを、あなたの YouTube チャンネルに予約投稿します（公開する曜日と時刻はコースの本数に合わせて選べます）。</li>
 </ul>
 
-<h2>お願いする Google の権限</h2>
+<h2>ご利用の流れ</h2>
+<ol>
+<li><strong>登録</strong>：Discord の #受付 で「お試し」か「本番で申し込む」を選び、質問フォーム（活動名・配信先・切り抜かないでほしいこと など）に答えます。</li>
+<li><strong>お試し3本（無料）</strong>：「お試し」を選んだ方には、動画ファイルでお渡しします。投稿はせず、YouTube の許可も支払いも要りません。</li>
+<li><strong>支払い</strong>：コースを選び、Stripe の支払いページで月額のお支払いを設定します。</li>
+<li><strong>YouTube の許可</strong>：投稿先のチャンネルを、Google の画面で許可します（下の「YouTube の許可について」）。</li>
+<li><strong>自動で作る</strong>：配信が終わると、切り抜きを自動で作ります。新しい配信がないときは、過去の配信から作ってよいかをお聞きします。</li>
+<li><strong>本人が OK</strong>：承認依頼が届きます。OK を押すまで、何も投稿されません。</li>
+<li><strong>投稿</strong>：OK した動画だけを、あなたの YouTube チャンネルに投稿します。</li>
+</ol>
+
+<div class="box ok">
+<strong>投稿は毎回、本人の OK が必要です。</strong>OK がない動画・返事がないまま72時間たった動画は投稿されません。OK のあとに動画やタイトルが1文字でも変わると、投稿は止まります。
+</div>
+
+<h2>料金（税込・月額）</h2>
+<table>
+<tr><th>コース</th><th>本数</th><th>月額</th></tr>
+<tr><td>週1コース</td><td>週1本（曜日と時刻は選べます）</td><td>3,000円</td></tr>
+<tr><td>週3コース</td><td>週3本（曜日と時刻は選べます）</td><td>5,000円</td></tr>
+<tr><td>毎日コース</td><td>1日1本</td><td>10,000円</td></tr>
+</table>
+<p>お試し3本は無料です。お支払いは Stripe で行い、カード情報は当サービスには届きません。解約はいつでも Discord の操作でできます（返金はありません）。詳しくは<a href="terms.html">利用規約</a>をご覧ください。</p>
+
+<h2>YouTube の許可について</h2>
+<p>投稿を始める前に、あなたが Google の画面で、投稿先チャンネルを選んで許可します。お願いする権限は次の2つだけです。</p>
 <ul>
-  <li><code>youtube.upload</code> — お客様が承認した動画を、お客様のチャンネルへアップロード（予約投稿）する</li>
-  <li><code>youtube.readonly</code> — 投稿先が、お客様が許可したチャンネルで間違いないかを確かめる</li>
+<li><strong>動画のアップロード</strong>（youtube.upload）：あなたが OK した切り抜き動画とサムネイルを、あなたのチャンネルにアップロードするために使います。</li>
+<li><strong>チャンネル情報の読み取り</strong>（youtube.readonly）：許可されたアカウントのチャンネルID・名前を確かめ、投稿先が登録したチャンネルと同じことを、投稿のたびに確認するためだけに使います。</li>
 </ul>
-<p>この権限では、動画の削除、公開済み動画の書き換え、チャンネル設定の変更、コメントや収益の操作はできません。
-許可はお客様の Google アカウントの「サードパーティ接続」からいつでも取り消せます。</p>
-<footer>お問い合わせ：houchide.kirinuki@gmail.com<br>制定日：2026年12月20日</footer>
+<p><strong>しないこと</strong>：動画の削除、公開済み動画の書き換え、チャンネル設定の変更、コメントの読み書き、収益の操作、Google のパスワードの閲覧。Google から得たデータを、広告・販売・AI の学習には使いません。</p>
+<p>当サービスによる Google API の利用は、<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>（Limited Use 要件を含む）に従います。許可はいつでも <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a> から取り消せます。当サービスは YouTube API Services を利用しており、<a href="https://www.youtube.com/t/terms">YouTube 利用規約</a>に同意いただく必要があります。</p>
+
+<h2>関連ページ</h2>
+<ul>
+<li><a href="privacy.html">プライバシーポリシー</a></li>
+<li><a href="terms.html">利用規約</a></li>
+<li><a href="tokushoho.html">特定商取引法に基づく表記</a></li>
+</ul>
+
+<h2>お問い合わせ</h2>
+<p>メール：houchide.kirinuki@gmail.com</p>
+
+<footer>
+<p>放置deキリヌキ（運営責任者：井上 裕太）　／　ホームページ：<a href="https://inoueyuta0328-beep.github.io/jutaku/">https://inoueyuta0328-beep.github.io/jutaku/</a></p>
+<h3>English summary</h3>
+<p>"Houchi de Kirinuki" is an automated clipping service for streamers. It selects highlights from a streamer's public VOD archives, makes vertical short videos with captions, and sends them to the streamer on Discord. A video is uploaded to the streamer's own YouTube channel only after the streamer explicitly approves that specific video. The service requests two YouTube scopes: <code>youtube.upload</code> (to upload approved videos and thumbnails) and <code>youtube.readonly</code> (to confirm the authorized channel is the registered one). It cannot delete videos or change channel settings. Pricing: 3,000 / 5,000 / 10,000 JPY per month (tax included) for 1 / 3 / 7 videos per week; the first 3 trial clips are free and delivered as files. See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms</a>. Contact: houchide.kirinuki@gmail.com</p>
+<p>This service's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. The service uses YouTube API Services.</p>
+</footer>
+</main>
 </body>
 </html>

@@ -1,66 +1,165 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>プライバシーポリシー — 自動切り抜き 投稿代行</title>
+<title>プライバシーポリシー / Privacy Policy | 放置deキリヌキ</title>
 <style>
-  :root { color-scheme: light dark; }
-  body { font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif;
-         line-height: 1.8; max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
-  h1 { font-size: 1.5rem; } h2 { font-size: 1.1rem; margin-top: 2rem; }
-  ul { padding-left: 1.2rem; } nav a { margin-right: 1rem; }
-  footer { margin-top: 3rem; font-size: .9rem; opacity: .7; }
+body{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.8;margin:0;color:#222;background:#fafafa}
+main{max-width:800px;margin:0 auto;padding:16px}
+h1{font-size:1.6rem}h2{font-size:1.2rem;border-left:5px solid #e0457b;padding-left:.5em;margin-top:2em}
+table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid #ccc;padding:.4em;text-align:left;vertical-align:top}th{background:#f0f0f0}
+.box{background:#fff4f8;border:1px solid #e0457b;border-radius:8px;padding:8px 14px}
+a{color:#0b57d0;word-break:break-all}
 </style>
 </head>
 <body>
-<nav><a href="./">サービスについて</a><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用規約</a><a href="tokushoho.html">特定商取引法に基づく表記</a></nav>
+<main>
+<p><a href="index.html">&larr; ホーム / Home</a>　|　<a href="#en">English</a>　|　<a href="terms.html">利用規約 / Terms</a>　|　<a href="tokushoho.html">特定商取引法に基づく表記</a></p>
 
 <h1>プライバシーポリシー</h1>
-<p>本ポリシーは「自動切り抜き 投稿代行」（以下「本サービス」）における情報の取り扱いを定めます。</p>
+<p>最終更新日：2026年12月22日　／　運営：放置deキリヌキ（運営責任者：井上 裕太）　／　連絡先：houchide.kirinuki@gmail.com　／　ホームページ：<a href="https://inoueyuta0328-beep.github.io/jutaku/">https://inoueyuta0328-beep.github.io/jutaku/</a></p>
+<p>放置deキリヌキ（以下「本サービス」）は、配信者のための自動切り抜きサービスです。本ポリシーは、本サービスが利用者の情報をどのように取得・利用・保存・共有するかを説明します。</p>
 
-<h2>1. 取得する情報</h2>
+<h2>1. 集める情報</h2>
+<table>
+<tr><th>情報</th><th>どこから</th><th>何のために</th></tr>
+<tr><td>Discord のユーザーID・表示名・専用チャンネルの書き込み</td><td>Discord</td><td>本人確認（承認者の登録）、承認依頼・連絡の送受信、問い合わせへの返答</td></tr>
+<tr><td>質問フォームの答え（活動名・読み方・呼び名・活動内容・持ち味・配信先 URL・SNS の URL・配信頻度・切り抜きの希望・NG・見た目の希望・一緒に配信する人）</td><td>利用者本人</td><td>配信者カード（本人の理解）の作成、切り抜きの場面選びと字幕・演出。NG は必ず守ります</td></tr>
+<tr><td>利用者が送った素材（ロゴ・BGM・効果音・フォント・アイコンなど）とその権利の確認</td><td>利用者本人</td><td>切り抜きへの使用</td></tr>
+<tr><td>配信の公開情報（動画・配信のタイトル・説明文・再生数・字幕・音声）</td><td>YouTube・Twitch の公開ページ</td><td>切り抜きの制作、最近の話題・用語の把握</td></tr>
+<tr><td>声の見本（話し手を見分けるための短い音声）</td><td>利用者本人またはコラボ相手の公開配信</td><td>字幕を話す人ごとに色分けするため</td></tr>
+<tr><td><strong>Google / YouTube から得る情報</strong>：YouTube の許可（アクセストークンと更新トークン）、許可されたチャンネルのID・名前</td><td>利用者が Google の画面で許可したとき</td><td>利用者が OK した動画のアップロード、投稿先の確認（下の第3項）</td></tr>
+<tr><td>お支払いの状態（Stripe の契約ID・顧客ID・コース・状態・次回更新日・カードの有効期限の年月）</td><td>Stripe</td><td>契約の確認、未払いの連絡。カード番号は本サービスには届きません</td></tr>
+<tr><td>操作の記録（誰がいつ承認・却下・許可・退会したか）</td><td>本サービス</td><td>承認した物と投稿した物が同じであることの確認、トラブルの調査</td></tr>
+</table>
+
+<h2>2. 使い道</h2>
+<p>上の目的にだけ使います。他の人・他の目的には使いません。広告には使わず、情報を販売しません。</p>
+
+<h2>3. Google / YouTube のデータの扱い</h2>
+<div class="box">
+<p>本サービスは YouTube API Services を利用します。利用者が許可した範囲は次の2つだけです。</p>
 <ul>
-  <li><strong>Google アカウント連携で得る情報</strong>：アクセストークン・リフレッシュトークン、お客様が選んだ YouTube チャンネルの識別子とチャンネル名、本サービスがアップロードした動画の識別子</li>
-  <li><strong>Discord で得る情報</strong>：Discord のユーザーID・表示名、専用チャンネルでのやりとり（承認・直しの依頼など）</li>
-  <li><strong>お客様が聞き込みフォームに書いた情報</strong>：活動名、SNS・配信サイトのURL、切り抜きの希望、NG など</li>
-  <li><strong>公開されている情報</strong>：お客様の公開動画・配信のタイトル、説明、字幕など</li>
+<li><code>https://www.googleapis.com/auth/youtube.upload</code>：利用者が「OK」を押した切り抜き動画とサムネイルを、利用者のチャンネルにアップロードするため（非公開で上げ、指定時刻に公開予約します）。</li>
+<li><code>https://www.googleapis.com/auth/youtube.readonly</code>：許可されたアカウントのチャンネルID・名前を取得し、投稿先が登録したチャンネルと同じかを、投稿のたびに確認するため。</li>
 </ul>
-<p>氏名・住所・電話番号・支払い情報・連絡先リスト・閲覧履歴などは、Google アカウント連携では取得しません。</p>
-
-<h2>2. 利用目的</h2>
+<p>削除・公開済み動画の書き換え・チャンネル設定の変更・コメントや収益の操作はできません。</p>
+</div>
 <ul>
-  <li>お客様が承認した切り抜き動画を、お客様の YouTube チャンネルへ予約投稿するため</li>
-  <li>投稿先チャンネルが正しいことを確かめるため</li>
-  <li>お客様の活動内容・好み・NG を理解し、切り抜きを作るため</li>
-</ul>
-<p>Google API から受け取った情報を、広告、販売、上記以外の目的には使いません。</p>
-
-<h2>3. 第三者への提供・処理の委託</h2>
-<ul>
-  <li>取得した情報を販売することはありません</li>
-  <li>切り抜きの編集やお客様の理解のために、AI サービス（Anthropic 社の Claude）で、公開動画の情報と聞き込みフォームの答えを処理します。Google API から受け取ったトークンをこの処理に渡すことはありません</li>
-  <li>やりとりには Discord を使います</li>
-  <li>法令に基づく場合を除き、上記以外の第三者に提供しません</li>
-</ul>
-
-<h2>4. Google API サービスのユーザーデータに関するポリシー</h2>
-<p>本サービスが Google API から受け取った情報の利用と他のアプリへの移転は、
-<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータに関するポリシー</a>
-（限定的使用の要件を含む）に従います。</p>
-
-<h2>5. 保管と安全管理</h2>
-<p>トークンは運営者の管理する端末内に保存し、外部に公開しません。お客様ごとに分けて保管し、本サービスの運営以外には使いません。</p>
-
-<h2>6. 削除と連携の解除</h2>
-<ul>
-  <li>Google アカウントの「サードパーティ接続」から、いつでも連携を取り消せます</li>
-  <li>ご依頼があれば、保存しているトークン・フォームの答え・やりとりの記録を削除します（法令や紛争対応のために必要な記録を除きます）</li>
-  <li>ご契約の終了時には、トークンを削除します</li>
+<li><strong>保存するもの</strong>：アクセストークン・更新トークン（利用者ごとのファイル。運営者の管理する端末内）、チャンネルID（登録の投稿先として）。チャンネル名は画面に表示するだけで保存しません。YouTube に置いた動画はあなたのチャンネルにあります。</li>
+<li><strong>共有・転送</strong>：トークンは誰にも渡しません。許可のあとの確認のため、チャンネルの名前とIDを、Discord で<strong>許可した本人だけに見える形</strong>で表示します。それ以外の第三者には渡しません。AI（Anthropic）にも送りません。</li>
+<li><strong>人が見ること</strong>：運営者は、不具合の調査・法令対応のためにだけ、記録を見ることがあります。</li>
+<li><strong>AI の学習・広告・販売</strong>：Google から得たデータを、AI・機械学習モデルの学習、広告（リターゲティング・パーソナライズ広告を含む）、販売、データブローカーへの提供に使いません。</li>
+<li><strong>Limited Use</strong>：本サービスによる Google API から受け取った情報の利用と他のアプリへの転送は、<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> の Limited Use 要件を含め、これに従います。</li>
+<li>本サービスは YouTube API Services を利用しています。ご利用には <a href="https://www.youtube.com/t/terms">YouTube 利用規約</a>への同意が必要です。YouTube によるデータの扱いは <a href="https://policies.google.com/privacy">Google プライバシーポリシー</a>をご覧ください。</li>
+<li><strong>許可の取り消し</strong>：いつでも <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a> から取り消せます。本サービスの退会でも、退会の手続きの中で許可を取り消し、保存したトークンとチャンネルIDをすぐに削除します。Google の画面から取り消した場合は、本サービスが気づいた時点（通常6時間以内）でトークンを削除し、チャンネルIDも7日以内に削除します。</li>
 </ul>
 
-<h2>7. 改定</h2>
-<p>本ポリシーを改定するときは、このページでお知らせします。</p>
-<footer>お問い合わせ：houchide.kirinuki@gmail.com<br>制定日：2026年12月20日</footer>
+<h2>4. 外部のサービスへの提供</h2>
+<table>
+<tr><th>提供先</th><th>渡す情報</th><th>目的</th></tr>
+<tr><td>Anthropic（AI「Claude」）</td><td>配信の字幕の文章、場面の画像（動画から切り出した静止画）、配信者カードの内容、質問フォームの答え、利用者が専用チャンネルに書いた文章、公開情報（タイトル・説明文など）</td><td>場面選び・演出の計画・タイトル作り・問い合わせへの返答。Google から得たデータは含みません。Anthropic での取り扱いは同社の規約とポリシーに従います</td></tr>
+<tr><td>Google / YouTube</td><td>利用者が OK した動画・サムネイル・タイトル・説明文・タグ</td><td>利用者のチャンネルへの投稿</td></tr>
+<tr><td>Discord</td><td>承認依頼・連絡・試写動画・利用者の書き込み</td><td>利用者とのやりとり（利用者の Discord アカウントでの操作）</td></tr>
+<tr><td>Stripe</td><td>顧客ID・コース。支払い情報は利用者が Stripe の画面に直接入力します</td><td>月額のお支払い</td></tr>
+</table>
+<p>字幕づくりの音声の文字起こし・話し手の判別は、運営者の端末内で行い、外部へ送りません。法令に基づく場合を除き、上記以外の第三者へ個人情報を提供しません。</p>
+
+<h2>5. 保存期間</h2>
+<ul>
+<li>作業中のファイル（元の配信から落とした部分・字幕・中間ファイル）：切り抜きが全部終わってから30日で、中間ファイルを消します。完成した動画・サムネイル・記録は残します。</li>
+<li>投稿から90日たった作業フォルダは、運営者の保管用ディスクへ移します。</li>
+<li>お預かりしたデータ（動画・声の見本・配信者カード・質問フォームの答え・素材）：退会から30日後に自動で完全に削除します。</li>
+<li>退会後も残す記録：登録の識別子、承認者の Discord ID、専用チャンネルの ID、契約の状態、操作の記録（誰がいつ何を承認したか）。権利と責任の確認のために保存し、動画・声・カード・質問の答えは含みません。削除を希望される場合は houchide.kirinuki@gmail.com へご連絡ください。</li>
+<li>YouTube から得た情報（トークン・チャンネルID）：退会の手続きのときにすぐ削除します。許可が取り消された・切れた場合は、トークンは気づいた時点で、チャンネルIDは7日以内に削除します。</li>
+</ul>
+
+<h2>6. 退会・削除・許可の取り消し</h2>
+<ul>
+<li>退会は Discord の <code>/退会</code> からいつでもできます。「期間の終わりで退会」か「今すぐ退会」を選べます。退会の手続きで、YouTube の許可を取り消し、制作と投稿を止めます。</li>
+<li>すでに YouTube に予約投稿した動画は、あなたのチャンネルに残ります。YouTube Studio で消せます。</li>
+<li>データの削除は、退会から30日後に自動で行います。早い削除を希望される場合は houchide.kirinuki@gmail.com へご連絡ください。</li>
+<li>YouTube から得た情報の削除だけをご希望の場合は、メールをいただいてから7日以内に削除します。</li>
+<li>許可だけを取り消す場合は <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a> から。</li>
+</ul>
+
+<h2>7. 安全管理</h2>
+<p>トークンや契約の情報は、運営者の管理する端末内のアクセスが限られた場所に保存します。Google のパスワードは取得しません。完全な安全を保証するものではありませんが、合理的な範囲で管理します。</p>
+
+<h2>8. Cookie・広告</h2>
+<p>このホームページは、Cookie を使った追跡・アクセス解析・広告を入れていません。ホームページは GitHub Pages で公開しており、GitHub が通信の記録（IP アドレスなど）を扱うことがあります。</p>
+
+<h2>9. 開示・訂正・削除の請求、変更</h2>
+<p>ご本人の情報の開示・訂正・削除は houchide.kirinuki@gmail.com で受け付けます。本ポリシーを変えるときは、Discord で利用者にお知らせします。Google から得たデータを新しい目的で使うときは、事前に同意をいただきます。</p>
+
+<hr>
+<h1 id="en">Privacy Policy (English)</h1>
+<p>Last updated: 2026-12-22. Operator: Houchi de Kirinuki (Yuta Inoue). Contact: houchide.kirinuki@gmail.com. Home page: <a href="https://inoueyuta0328-beep.github.io/jutaku/">https://inoueyuta0328-beep.github.io/jutaku/</a></p>
+<p>"Houchi de Kirinuki" (the "Service") is an automated clipping service for streamers. This policy explains how the Service collects, uses, stores and shares information.</p>
+
+<h2>1. Information we collect</h2>
+<ul>
+<li><strong>Discord</strong>: your Discord user ID, display name, and messages in your private channel (to identify the approver, send approval requests and reply to you).</li>
+<li><strong>Intake form answers</strong> you provide: activity name and reading, nicknames, content, strengths, links to your channels and social accounts, schedule, clip preferences, topics to avoid (NG), look-and-feel, and collaborators. Used to build a "streamer card" and to select and caption clips. NG items are always respected.</li>
+<li><strong>Materials you send</strong> (logos, music, sound effects, fonts, icons) and your confirmation that you have the rights to them.</li>
+<li><strong>Public information</strong> about your streams from YouTube and Twitch (titles, descriptions, view counts, captions, audio of public VODs).</li>
+<li><strong>Voice samples</strong>: short audio taken from public streams, used only to tell speakers apart for color-coded captions.</li>
+<li><strong>Google / YouTube data</strong>, only when you authorize: OAuth access and refresh tokens, and the ID and name of the authorized channel.</li>
+<li><strong>Billing status from Stripe</strong>: subscription and customer IDs, plan, status, next renewal date, and card expiry month/year. We never receive your card number.</li>
+<li><strong>Audit records</strong>: who approved, rejected, authorized or left, and when.</li>
+</ul>
+
+<h2>2. How we use it</h2>
+<p>Only for the purposes above. We do not use it for advertising and we do not sell it.</p>
+
+<h2>3. Google and YouTube user data</h2>
+<div class="box">
+<p>The Service uses YouTube API Services. It requests only these scopes:</p>
+<ul>
+<li><code>https://www.googleapis.com/auth/youtube.upload</code> &ndash; to upload, to your own channel, the clip videos and thumbnails that you have explicitly approved (uploaded as private with a scheduled publish time).</li>
+<li><code>https://www.googleapis.com/auth/youtube.readonly</code> &ndash; to read the ID and name of the authorized channel and verify, before every upload, that it is the channel you registered.</li>
+</ul>
+<p>The Service cannot delete videos, edit already-published videos, change channel settings, or read or write comments or revenue data.</p>
+</div>
+<ul>
+<li><strong>Stored</strong>: OAuth tokens (a per-client file on the operator's own machine) and the channel ID (as your registered upload destination). The channel name is displayed but not stored.</li>
+<li><strong>Sharing</strong>: Tokens are never shared. To let you confirm the authorization, the channel name and ID are shown on Discord in a message visible only to you. Google user data is not shared with any other third party and is not sent to Anthropic.</li>
+<li><strong>Human access</strong>: the operator may view records only to investigate faults or comply with law.</li>
+<li><strong>No AI training, ads, or sale</strong>: we do not use Google user data to train AI or machine-learning models, for advertising (including retargeting or personalized ads), or sell or transfer it to data brokers.</li>
+<li><strong>Limited Use</strong>: the Service's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+<li>The Service uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+<li><strong>Revoking access</strong>: you can revoke access at any time at <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>. When you leave the Service, we revoke the authorization and immediately delete the stored token and channel ID. If you revoke access on Google's page instead, we delete the token when we detect it (normally within 6 hours) and the channel ID within 7 days.</li>
+</ul>
+
+<h2>4. Who we share data with</h2>
+<ul>
+<li><strong>Anthropic (the "Claude" AI)</strong>: caption text of streams, still frames cut from videos, your streamer card, your intake answers, messages you write in your channel, and public titles/descriptions &ndash; to select scenes, plan edits, write titles and reply to you. No Google user data is included. Anthropic handles data under its own terms and policies.</li>
+<li><strong>Google / YouTube</strong>: the approved video, thumbnail, title, description and tags, uploaded to your channel.</li>
+<li><strong>Discord</strong>: approval requests, notices, preview videos and your messages.</li>
+<li><strong>Stripe</strong>: customer ID and plan; payment details are entered directly on Stripe's pages.</li>
+</ul>
+<p>Speech-to-text and speaker detection run on the operator's own machine and are not sent out. We do not provide personal information to anyone else except as required by law.</p>
+
+<h2>5. Retention</h2>
+<ul>
+<li>Working files: intermediate files are deleted 30 days after all clips of an order are finished; finished videos, thumbnails and logs are kept; folders are moved to archive storage 90 days after publishing.</li>
+<li>Data we hold for you (videos, voice samples, streamer card, intake answers, materials) is permanently deleted automatically 30 days after you leave.</li>
+<li>Kept after leaving: an account identifier, the approver's Discord ID, the Discord channel ID, subscription status and the audit record (who approved what and when) &ndash; not videos, voices, cards or intake answers. Contact houchide.kirinuki@gmail.com to request deletion of these.</li>
+<li>YouTube data (tokens and channel ID) is deleted immediately when you leave. If the authorization is revoked or expires, the token is deleted when detected and the channel ID within 7 days.</li>
+</ul>
+
+<h2>6. Leaving, deletion and revoking access</h2>
+<p>Use <code>/退会</code> (leave) in Discord at any time, at the end of the paid period or immediately. We revoke your Google authorization and stop production and posting. Videos already scheduled on YouTube remain on your channel; delete them in YouTube Studio if you wish. If you ask us by email to delete only your YouTube data, we delete it within 7 days. To revoke only the Google authorization, use <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.</p>
+
+<h2>7. Security</h2>
+<p>Tokens and billing information are stored in access-limited locations on the operator's machine. We never obtain your Google password. We take reasonable measures, but cannot guarantee absolute security.</p>
+
+<h2>8. Cookies and advertising</h2>
+<p>This website uses no tracking cookies, analytics or advertising. It is hosted on GitHub Pages, and GitHub may process access logs such as IP addresses.</p>
+
+<h2>9. Your requests and changes</h2>
+<p>Contact houchide.kirinuki@gmail.com to request access, correction or deletion. We will notify users on Discord when this policy changes, and ask for your consent before using Google user data for any new purpose.</p>
+</main>
 </body>
 </html>
