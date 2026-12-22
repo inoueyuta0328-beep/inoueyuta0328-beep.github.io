@@ -29,6 +29,7 @@ a{color:#0b57d0;word-break:break-all}
 <tr><td>利用者が送った素材（ロゴ・BGM・効果音・フォント・アイコンなど）とその権利の確認</td><td>利用者本人</td><td>切り抜きへの使用</td></tr>
 <tr><td>配信の公開情報（動画・配信のタイトル・説明文・再生数・字幕・音声）</td><td>YouTube・Twitch の公開ページ</td><td>切り抜きの制作、最近の話題・用語の把握</td></tr>
 <tr><td>活動の経歴（活動の始まり・所属・大会の成績・節目など）</td><td>インターネットで公開されている記事などから、調べることがあります</td><td>利用者の歩みを理解し、切り抜きの場面選び・演出・やりとりに活かすため</td></tr>
+<tr><td>利用者本人の X の公開投稿（質問フォームで教えていただいたアカウントのみ）</td><td>X の公式 API</td><td>最近の活動を理解するため、AI（Claude）で短いメモにします。投稿の文章は保存しません</td></tr>
 <tr><td>声の見本（話し手を見分けるための短い音声）</td><td>利用者本人またはコラボ相手の公開配信</td><td>字幕を話す人ごとに色分けするため</td></tr>
 <tr><td><strong>Google / YouTube から得る情報</strong>：YouTube の許可（アクセストークンと更新トークン）、許可されたチャンネルのID・名前</td><td>利用者が Google の画面で許可したとき</td><td>利用者が OK した動画のアップロード、投稿先の確認（下の第3項）</td></tr>
 <tr><td>お支払いの状態（Stripe の契約ID・顧客ID・コース・状態・次回更新日・カードの有効期限の年月）</td><td>Stripe</td><td>契約の確認、未払いの連絡。カード番号は本サービスには届きません</td></tr>
@@ -60,7 +61,7 @@ a{color:#0b57d0;word-break:break-all}
 <h2>4. 外部のサービスへの提供</h2>
 <table>
 <tr><th>提供先</th><th>渡す情報</th><th>目的</th></tr>
-<tr><td>Anthropic（AI「Claude」）</td><td>配信の字幕の文章、場面の画像（動画から切り出した静止画）、配信者カードの内容、質問フォームの答え、利用者が専用チャンネルに書いた文章、公開情報（タイトル・説明文など）</td><td>場面選び・演出の計画・タイトル作り・問い合わせへの返答。Google から得たデータは含みません。Anthropic での取り扱いは同社の規約とポリシーに従います</td></tr>
+<tr><td>Anthropic（AI「Claude」）</td><td>配信の字幕の文章、場面の画像（動画から切り出した静止画）、配信者カードの内容、質問フォームの答え、利用者が専用チャンネルに書いた文章、公開情報（タイトル・説明文・利用者本人の X の公開投稿など）</td><td>場面選び・演出の計画・タイトル作り・問い合わせへの返答。Google から得たデータは含みません。Anthropic での取り扱いは同社の規約とポリシーに従います</td></tr>
 <tr><td>Google / YouTube</td><td>利用者が OK した動画・サムネイル・タイトル・説明文・タグ</td><td>利用者のチャンネルへの投稿</td></tr>
 <tr><td>Discord</td><td>承認依頼・連絡・試写動画・利用者の書き込み</td><td>利用者とのやりとり（利用者の Discord アカウントでの操作）</td></tr>
 <tr><td>Stripe</td><td>顧客ID・コース。支払い情報は利用者が Stripe の画面に直接入力します</td><td>月額のお支払い</td></tr>
@@ -106,6 +107,7 @@ a{color:#0b57d0;word-break:break-all}
 <li><strong>Materials you send</strong> (logos, music, sound effects, fonts, icons) and your confirmation that you have the rights to them.</li>
 <li><strong>Public information</strong> about your streams from YouTube and Twitch (titles, descriptions, view counts, captions, audio of public VODs).</li>
 <li><strong>Career history</strong>: we may look up your activity history (start of activity, teams, tournament results, milestones) in publicly available articles and similar sources, to understand your work when selecting and editing clips and replying to you.</li>
+<li><strong>Your public posts on X</strong> (only the account you give us in the intake form), read through the official X API. An AI (Claude) turns them into short notes so we can understand your recent activities. We do not store the text of the posts.</li>
 <li><strong>Voice samples</strong>: short audio taken from public streams, used only to tell speakers apart for color-coded captions.</li>
 <li><strong>Google / YouTube data</strong>, only when you authorize: OAuth access and refresh tokens, and the ID and name of the authorized channel.</li>
 <li><strong>Billing status from Stripe</strong>: subscription and customer IDs, plan, status, next renewal date, and card expiry month/year. We never receive your card number.</li>
@@ -136,7 +138,7 @@ a{color:#0b57d0;word-break:break-all}
 
 <h2>4. Who we share data with</h2>
 <ul>
-<li><strong>Anthropic (the "Claude" AI)</strong>: caption text of streams, still frames cut from videos, your streamer card, your intake answers, messages you write in your channel, and public titles/descriptions &ndash; to select scenes, plan edits, write titles and reply to you. No Google user data is included. Anthropic handles data under its own terms and policies.</li>
+<li><strong>Anthropic (the "Claude" AI)</strong>: caption text of streams, still frames cut from videos, your streamer card, your intake answers, messages you write in your channel, and public information (titles, descriptions, your own public X posts) &ndash; to select scenes, plan edits, write titles and reply to you. No Google user data is included. Anthropic handles data under its own terms and policies.</li>
 <li><strong>Google / YouTube</strong>: the approved video, thumbnail, title, description and tags, uploaded to your channel.</li>
 <li><strong>Discord</strong>: approval requests, notices, preview videos and your messages.</li>
 <li><strong>Stripe</strong>: customer ID and plan; payment details are entered directly on Stripe's pages.</li>
